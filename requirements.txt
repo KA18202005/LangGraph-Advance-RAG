@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-community
+streamlit
+ipykernel
+langchain-google-genai
+python-dotenv
+pypdf
+faiss-cpu
+langchain-huggingface
+langchain-core
+sentence-transformers
